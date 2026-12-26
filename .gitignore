@@ -1,0 +1,17 @@
+build/
+.vscode/
+.idea/
+.vs/
+*.user
+*.log
+*.exe
+*.dll
+*.lib
+*.pdb
+*.obj
+*.ilk
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/

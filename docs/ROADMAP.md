@@ -1,0 +1,1 @@
+# Roadmap\n\n1. Stabilize native game and add unit tests.\n2. Extract vehicle, combat and world modules into separate C++ classes.\n3. Add server-authoritative multiplayer rooms and state replication.\n4. Add Emscripten browser target and browser networking bridge.\n5. Add audio, imported models, settings and persistence.\n
